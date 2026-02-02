@@ -47,7 +47,7 @@ class ResenaCreateView(LoginRequiredMixin, CreateView):
 
 class ResenaUpdateView(LoginRequiredMixin, UpdateView):
     model = Resena
-    #form_class = ResenaForm
+    form_class = ResenaForm
     success_url = reverse_lazy('listado_resenas')
 
 
